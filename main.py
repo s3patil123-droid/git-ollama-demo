@@ -3,6 +3,7 @@ import json
 import urllib.request
 
 def ask_ollama(question):
+    print("Welcome to the Ollama AI assistant!")
     url = "http://localhost:11434/api/generate"
 
     data = {
